@@ -1,0 +1,132 @@
+/* RESET */
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Variables de color */
+:root {
+  --discord-blue: rgb(88, 101, 242);
+  --discord-white: rgb(255, 255, 255);
+  --discord-gray: rgb(43, 43, 43);
+  --discord-black: rgb(0, 0, 0);
+}
+
+/* Estilos generales */
+body{
+    font-family: Open Sans, sans-serif; 
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--discord-blue);
+}
+
+/* HEADER */
+.encabezado{
+    display: flex;
+    align-items: center;
+    justify-content: center;   /*  Centra todo el grupo logo + menú + login */
+    gap: 200px;                 /*  Espacio entre logo, menú y botón */
+    padding: 20px 40px; 
+    background-color: var(--discord-blue);
+}
+
+.logo{
+    width: 120px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+.bars{
+    display: none;
+}
+
+/* MENU */
+.menu {
+    display: flex;
+    gap: 10px; /*  espacio entre los enlaces del menú */
+}
+
+/* Estilos para los enlaces del menú */
+.menu a {
+    text-decoration: none;
+    color:white;
+    padding: 15px 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    color: white; 
+    transform: scale(1.1);   
+}
+
+/* BOTON LOGIN */
+.login_btn{
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    border: none;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login_btn:hover{
+    background-color: var(--discord-blue);
+    color: white;
+    border: 2px solid white;
+}
+
+/* HERO */
+.hero{
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+    padding: 60px 40px; 
+    gap: 40px; 
+    background-color: var(--discord-blue);
+
+   
+}
+
+/* CONTENIDO */
+.contenido{
+    text-align: start;
+    color: white;
+    padding: 20px;
+    max-width: 500px;
+}
+
+.contenido h2{
+    font-size: 45px;
+    line-height: 1.1; 
+    padding: 45px 0; 
+    font-family: Lilita One, cursive;
+    font-weight: bold;
+}
+
+.contenido p{
+    font-size: 18px; 
+    margin-top: 15px; 
+    padding: 0;
+}
+
+/* IMAGEN */
+.imagen1{
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+}
+
+
+.imagen1 img{
+    width: 600px; 
+}

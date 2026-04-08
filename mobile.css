@@ -1,0 +1,66 @@
+@media (max-width: 480px){
+
+/* MENU */
+.encabezado{
+    background-color: var(--discord-gray);
+}
+
+.bars{
+    display: block;
+    margin-left: auto; 
+}
+
+.bars i {
+    font-size: 35px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.bars i:hover {
+   transform: scale(1.1);
+}
+
+.menu {
+    display: none; 
+
+}
+
+.login_btn{
+    display: none;
+}
+
+
+/* CONTENIDO */
+.hero{
+    flex-direction: column;
+}
+
+
+.contenido{
+    text-align: center
+}
+
+.contenido h2{
+    line-height: 1.1; 
+    padding: 45px 0; 
+}
+
+.contenido p{
+    margin-top: 15px; 
+    padding: 0;
+}
+
+/* IMAGEN */
+.imagen1{
+    align-items: center; 
+    justify-content: center; 
+}
+
+.imagen1 img{
+    width: 450px; 
+}
+
+
+}
+
